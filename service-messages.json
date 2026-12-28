@@ -565,7 +565,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726774Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726774Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726775Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726776Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576447Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764471Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764472Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1183611\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764472Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -757,46 +757,6 @@
     "body": {
       "contentType": "html",
       "content": "<p><b>[Introduction]</b></p>\n<p>We’re improving the reliability and performance of <b>Microsoft Edge Workspaces</b> by migrating to a new architecture. Workspaces, introduced in 2022, lets users create durable sets of tabs that can be saved and shared. As part of this update, we will migrate saved Workspace data from OneDrive/SharePoint to the Edge Sync service and remove the collaboration/share functionality.</p>\n\n<p><b>[When this will happen:]</b></p>\n<p>General Availability (Production, GCC, GCCH, DoD): Rollout begins mid-February 2026.</p>\n\n<p><b>[How this affects your organization:]</b></p>\n<p><b>Who is affected:</b> All organizations using Microsoft Edge Workspaces.</p>\n<p><b>What will happen:</b></p>\n<ul>\n<li>Saved Workspace data will migrate from OneDrive/SharePoint to Edge Sync service.</li>\n<li>Collaboration and sharing functionality will be removed.</li>\n<li>Organizations that have disabled Workspaces via <code>EdgeWorkspacesEnabled</code> policy will not have data migrated.</li>\n<li>If Sync is disabled through policy, existing Workspaces created under the current architecture will still migrate. However, new Workspaces created after migration will not sync across devices and will remain local to each device.</li></ul><p><b>[What you can do to prepare:]</b></p>\n<ul>\n<li>No admin action is required; migration will occur automatically during rollout.</li>\n<li>If you wish to opt out, contact Microsoft CSS before rollout begins.</li>\n<li>If your organization has significant Workspace usage, notify users and update internal documentation.</li>\n</ul><p>Learn more: <a href=\"https://aka.ms/edgeworkspaces/learn-more-new-workspaces\" target=\"_blank\">Workspaces in Microsoft Edge</a></p><ul>\n</ul>\n\n<p><b>[Compliance considerations:]</b></p>\n<p>No compliance considerations identified, review as appropriate for your organization.</p>"
-    }
-  },
-  {
-    "startDateTime": "2025-12-09T00:17:22Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-06-12T16:22:56.12Z",
-    "title": "(Updated) Microsoft Teams: Find SharePoint agents in Teams chats and Teams Store",
-    "id": "MC1193415",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "User impact",
-      "Admin impact"
-    ],
-    "isMajorChange": true,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Copilot (Microsoft 365)"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "RoadmapIds",
-        "value": "515465"
-      },
-      {
-        "name": "Summary",
-        "value": "Users can discover and add SharePoint agents directly within Microsoft Teams chats on Desktop and Mac via the Add Agents and Bots option or Teams Store under Agents. Rolling out from mid-October to November 2026, the feature is enabled by default with no admin action required."
-      },
-      {
-        "name": "Platforms",
-        "value": "Desktop, Mac"
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated June 12, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p>With this release, users can discover and add <b>SharePoint agents</b> directly within <i>Microsoft Teams chats</i> on<i> Desktop and Mac</i>. Agents can be added via the <b><i>Add Agents and Bots</i></b> option in the chat roster dropdown, which opens the in-context store for discovery and selection. This enables users to quickly bring SharePoint agents into conversations to support collaboration.</p>\n\n<p>Additionally, SharePoint agents are available in the<i> Teams Store</i> under the <i><b>Agents</b></i> category, making them easier to find and deploy across Teams experiences.</p>\n\n<p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=515465\" target=\"_blank\">515465</a>.</p>\n\n<p><b>[When this will happen]</b></p><ul>\n<li><b>Targeted Release: </b>Rolling out in mid-October 2026 (previously mid-July) and expected to complete in late October 2026 (previously late July).</li><li><b>General Availability:</b> Rolling out in late October 2026 (previously late July) and expected to complete by late November 2026 (previously late August).</li>\n</ul>\n\n<p><b>[How this affects your organization]</b></p>\n<ul>\n<li><b>Who is affected:</b> All users of Microsoft Teams on Desktop and Mac.</li>\n<li><b>What will happen:</b>\n  <ul>\n    <li>Users will be able to discover and add SharePoint agents from the in-context store in<i> Teams chats</i>.</li>\n    <li>SharePoint agents will be available in the <i>Teams Store</i> under the <b><i>Agents</i></b> category.</li>\n    <li>Agents can be added via the <i><b>Add Agents and Bots</b></i> option in the chat roster dropdown.</li>\n    <li>No admin action is required; the feature is <b>enabled by default</b>.</li>\n    <li>Existing policies are respected; no changes to admin controls are needed.</li>\n  </ul>\n</li>\n</ul>\n\n<p><b>[What you can do to prepare]</b></p>\n<ul>\n<li>Ensure that intended users have E3 or E5 (with Teams) licensing, and one of the following options:&nbsp;<ul><li>Microsoft 365 Copilot license OR</li><li>Pay-as-you-go (PAYG) separately setup for SharePoint agents on MAC.</li></ul></li></ul><ul><li>Inform helpdesk staff in case users have questions about accessing or using SharePoint agents.</li>\n<li>Share this update with users to highlight new collaboration opportunities.</li>\n<li>Update internal documentation if you maintain guidance on Teams agents or bots.</li></ul><p>Learn more:&nbsp;<a href=\"https://support.microsoft.com/office/share-an-agent-from-sharepoint-in-teams-6dcbf7b5-8c13-44e5-a68a-dbd71fb76ad3\" target=\"_blank\">Share an agent from SharePoint in Teams | Microsoft Support</a></p><p><b>[Compliance considerations]</b></p>\n<p>No compliance considerations identified, review as appropriate for your organization.</p>"
     }
   },
   {
@@ -1869,7 +1829,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726466Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726466Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726467Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726468Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726468Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726473Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764074Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764075Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764076Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764076Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764077Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1239927\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764078Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -2112,7 +2072,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1247896\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727396Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1247896\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727396Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1247896\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765245Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1247896\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765246Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -2330,7 +2290,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726895Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726895Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726896Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726897Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764646Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764646Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764647Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1253752\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764648Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -3964,7 +3924,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727371Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727372Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727372Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765214Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765215Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1317836\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765215Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -4093,7 +4053,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726605Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"Mac\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726605Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726606Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764251Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"Mac\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764252Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1323270\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764254Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -4230,7 +4190,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726841Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726842Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726842Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764573Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764574Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1330891\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764575Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -5333,7 +5293,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727764Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727765Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727765Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765677Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765677Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1419798\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765678Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -5838,36 +5798,6 @@
     }
   },
   {
-    "startDateTime": "2026-07-27T16:31:12Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-07-27T16:31:28.627Z",
-    "title": "MDO Encrypted email attachment protection",
-    "id": "MC1440701",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Defender XDR"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft Defender for Office 365 will introduce an opt-in Safe Attachments policy to quarantine emails with password-protected attachments that cannot be scanned. Administrators can control release, users can self-release with passwords, and the feature supports various file types. Rollout begins August 2026 worldwide."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p><b>What and Why:</b></p>\n<p>Organizations commonly use encrypted or password-protected attachments to securely share sensitive information through email. However, when Microsoft Defender for Office 365 cannot obtain the attachment password during scanning or detonation, the content cannot be fully analyzed for threats.</p>\n<p>To help organizations reduce risk from unscanned content, Microsoft is introducing a new opt-in setting in Safe Attachments policies. This setting allows administrators to automatically quarantine email messages that contain password-protected attachments when Microsoft Defender for Office 365 cannot complete scanning or detonation. This enhancement provides administrators with greater control over potentially risky content while preserving business workflows through controlled release options.</p>\n\n<p><b>Rollout Schedule:</b></p>\n<ul>\n<li>Worldwide: Early August 2026 through Late August 2026</li>\n<li>GCC: Late August 2026 through Late September 2026</li>\n<li>GCC High: Late August 2026 through Late October 2026</li>\n<li>DoD: Late August 2026 through Late October 2026</li>\n</ul>\n\n<p><b>Impact on Your Organization:</b></p>\n<p><b>Who is affected:</b></p>\n<ul>\n<li>Administrators managing Safe Attachments policies.</li>\n<li>Security operations teams responsible for quarantine management.</li>\n<li>Users who receive password-protected email attachments.</li>\n</ul>\n\n<p><b>Platforms/Services:</b></p>\n<ul>\n<li>Microsoft Defender for Office 365</li>\n<li>Safe Attachments</li>\n<li>Quarantine</li>\n<li>Advanced Hunting</li>\n<li>Exchange Online</li>\n</ul>\n\n<p><b>What will happen:</b></p>\n<ul>\n<li>This feature is off by default and requires administrator opt-in.</li>\n<li>Administrators can configure Safe Attachments policies to quarantine messages when password-protected content cannot be scanned or detonated.</li>\n<li>Organizations can pilot the feature using a separate scoped Safe Attachments policy.</li>\n<li>Users can self-release eligible messages by providing the attachment password. A just-in-time detonation is performed before release.</li>\n<li>Security administrators can release quarantined messages without requiring the attachment password.</li>\n<li>Supported file categories include ZIP, GZIP, 7z, RAR, PDF, and Microsoft Office file formats.</li>\n<li>Selected file categories can be excluded from protection.</li>\n</ul>\n\n<p><b>Important:</b></p>\n<ul>\n<li>Users should only enter the attachment password.</li>\n<li>Users should never enter account credentials, banking passwords, or unrelated passwords.</li>\n<li>Users should only release expected messages from validated senders.</li>\n<li>Unexpected protected email messages should be escalated to SecOps.</li></ul><ul>\n</ul>\n\n\n<p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-1.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-2.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-3.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-4.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-5.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-6.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-7.png\" style=\"width: 624px;\"><b><br></b></p><p><img src=\"https://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/07/21287-8.png\" style=\"width: 624px;\"><b><br></b></p><p><b>SecOps teams:</b></p>\n<p><code>EmailAttachmentInfo\n| where AdditionalFields contains \"IsPasswordProtectedItem\"</code></p>\n\n<p><b>Action Required/Recommendations:</b></p>\n<p>No action is required unless you want to use this capability.</p>\n<ul>\n<li>Review Safe Attachments policies.</li>\n<li>Consider a pilot deployment.</li>\n<li>Review quarantine release procedures.</li>\n<li>Update internal documentation.</li>\n<li>Communicate the change to support and helpdesk teams.</li>\n<li>Educate users on appropriate use of attachment passwords during message release.</li>\n<li>Review Microsoft Defender for Office 365 documentation.</li>\n<ul><li><span><a href=\"https://learn.microsoft.com/defender-office-365/mdo-about\"><span>Microsoft\nDefender for Office 365 overview | Microsoft Learn</span></a></span><span>&nbsp;</span></li><li><span><a href=\"https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about\">Safe\nAttachments - Microsoft Defender for Office 365 | Microsoft Learn</a></span><span>&nbsp;</span></li><li><span><a href=\"https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-policies-configure\">Set\nup Safe Attachments policies in Microsoft Defender for Office 365 - Microsoft\nDefender for Office 365 | Microsoft Learn</a></span><span>&nbsp;</span></li><li><span><a href=\"https://learn.microsoft.com/defender-office-365/quarantine-admin-manage-messages-files\"><span>Manage\nquarantined messages and files as an admin | Microsoft Defender for Office 365\n| Microsoft Learn</span></a></span><span>&nbsp;</span></li></ul></ul>\n\n\n<p><b>Compliance considerations:</b></p>\n<p>The change modifies how password-protected email attachments may be processed and accessed when organizations enable the feature. Administrators gain new controls through Safe Attachments policies and can identify affected content using Advanced Hunting. No other compliance considerations were identified.</p>"
-    }
-  },
-  {
     "startDateTime": "2026-07-28T21:20:11.103Z",
     "endDateTime": "2027-07-28T21:20:11.1Z",
     "lastModifiedDateTime": "2026-07-28T21:20:12.29Z",
@@ -6047,7 +5977,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1442614\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727143Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1442614\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727143Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1442614\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764942Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1442614\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764942Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -6091,7 +6021,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727516Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727516Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727517Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765391Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765391Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443517\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765392Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -6131,7 +6061,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727627Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727628Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727628Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727629Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727629Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765519Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576552Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576552Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765521Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1443518\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765522Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -6393,7 +6323,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772615Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726151Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726151Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763711Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763712Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1447682\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763712Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -6798,7 +6728,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727089Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772709Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772709Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772709Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727091Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764874Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764875Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764875Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764876Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1454114\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764877Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -7090,7 +7020,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1455014\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727042Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1455014\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727043Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1455014\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764813Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1455014\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764815Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -7518,45 +7448,6 @@
     }
   },
   {
-    "startDateTime": "2026-08-24T22:58:14Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-09T17:29:20.757Z",
-    "title": "(Updated) Microsoft Teams Rooms on Android: room users can change the app language",
-    "id": "MC1461164",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "User impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Teams"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "RoadmapIds",
-        "value": "565425"
-      },
-      {
-        "name": "Summary",
-        "value": "Teams Rooms on Android will allow users to temporarily change the app language per session from the console, aligning with Windows experience. This feature rolls out from June to October 2026 with app version 2.12.0+, resets after restart, requires no admin action, and does not affect system settings."
-      },
-      {
-        "name": "Platforms",
-        "value": "Android"
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated September 9, 2026: We have updated the timeline. Thank you for your patience. </p><p><b>[What and why:]</b></p>\n\n<p>Teams Rooms on Android users will soon be able to temporarily change the display language of the Teams app directly from the room console, without requiring administrator involvement. This update brings Teams Rooms on Android in line with the existing Teams Rooms on Windows experience and supports organizations that operate in multilingual environments or have regional language requirements.</p>\n\n<p>The language selection applies only to the current session. When the Teams Rooms app restarts, it automatically returns to the room's configured default language, ensuring the device is not left in an unexpected language for the next user.</p>\n\n<p><b>[Rollout schedule:]</b></p>\n\n<ul>\n<li><b>Targeted Release (Worldwide):</b> Rollout begins in late June 2026 and is expected to complete by late September 2026.</li>\n<li><b>General Availability (Worldwide):</b> Rollout begins in late September 2026 (previously early September) and is expected to complete by late October 2026.</li>\n</ul>\n\n<p><b>[Impact on your organization:]</b></p>\n\n<p>This feature will be available by default for Teams Rooms on Android devices running Teams Rooms app version 2.12.0 or later.</p>\n\n<ul>\n<li>A new <b>Language</b> option will appear on the Teams Rooms console home screen.</li>\n<li>Selecting the option opens a list of available Teams app languages.</li>\n<li>After a language is selected, the Teams Rooms app reloads and briefly displays the Teams curtain before returning in the chosen language.</li>\n<li>The language choice is session-scoped and automatically resets to the room's configured default language the next time the Teams Rooms app restarts.</li>\n<li>User language selections do not permanently override administrator-configured language settings.</li>\n<li>The change applies only to the Teams Rooms app and does not affect the device operating system, peripherals, keyboard language, or administrative settings.</li>\n</ul>\n\n<p><b>[Action required / Recommendations:]</b></p>\n\n<p>No admin action is required. The feature will be enabled automatically when eligible devices update to Teams Rooms on Android app version 2.12.0 or later.</p>\n\n<p>We recommend that administrators:</p>\n\n<ul>\n<li>Confirm that Teams Rooms on Android devices are running a supported operating system version and are configured to receive the Teams Rooms app version 2.12.0 update.</li>\n<li>Verify that the default Teams app language is configured appropriately for each room, since rooms will revert to this language after each app restart.</li>\n<li>Update room guidance, signage, and user documentation to explain that language selection is temporary and applies only to the current session.</li>\n</ul>\n\n<p><b>[Compliance considerations:]</b></p>\n\n<p>No compliance considerations identified, review as appropriate for your organization.</p>"
-    }
-  },
-  {
     "startDateTime": "2026-08-24T22:58:41Z",
     "endDateTime": "2027-04-12T08:00:00Z",
     "lastModifiedDateTime": "2026-10-20T16:36:54.553Z",
@@ -7705,44 +7596,6 @@
     "body": {
       "contentType": "html",
       "content": "<p>Updated December 2, 2026: We paused rollout of this feature at this time. We will communicate via Message center when we are ready to proceed. We apologize for any inconvenience.&nbsp;</p><p><b>[What and why]</b></p><p>We're updating the domain used for Microsoft Entra identity and access management self-service experiences. As part of this change, <b>myaccount.microsoft.com</b> will move to <b>myaccount.cloud.microsoft</b>. Experiences currently hosted on separate domains will also be consolidated under the <b>myaccount.cloud.microsoft </b>domain.</p><p>The following experiences are included in this update:</p><ul><li>myaccount.microsoft.com</li><li>myapps.microsoft.com</li><li>myaccess.microsoft.com</li><li>mystaff.microsoft.com</li></ul><p>This change provides a more consistent and unified access point for identity and access management self-service experiences while supporting ongoing improvements to our service infrastructure.</p><p><b>[Rollout schedule]</b></p><ul><li><b>General Availability (Worldwide):</b> We will communicate via Message center when we are ready to proceed.&nbsp;</li></ul><p><b>[Impact on your organization]</b></p><p><i>Who is affected</i></p><ul><li>Users who access Microsoft Entra self-service identity and access management experiences</li><li>Administrators who manage network, proxy, firewall, or endpoint allowlists</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Entra</li><li>Web</li></ul><p>What will happen</p><p>For users</p><ul><li>No action is required.</li><li>Users accessing supported experiences will be automatically redirected to the new domain.</li><li>Core functionality and existing workflows will remain unchanged.</li><li>Over time, self-service identity and access management experiences will be available through a unified domain experience.</li></ul><p>For administrators</p><ul><li>Most organizations are not expected to require configuration changes.</li><li>Organizations that manage network, proxy, firewall, or endpoint allowlists should verify that required <b>cloud.microsoft</b> domains are accessible.</li><li>Failure to allow required domains may result in users being unable to access these experiences after the rollout.</li></ul><p><b>[Action required and recommendations]</b></p><p>Recommended actions for administrators</p><p>Before rollout begins:</p><ul><li>Review network, proxy, firewall, and endpoint policies that restrict access to Microsoft services.</li><li>Verify that <b>*.cloud.microsoft</b> is included in required allowlists where applicable.</li><li>Confirm that access to <b>myaccount.cloud.microsoft</b> is not blocked within your environment.</li><li>Review internal documentation or user guidance that references the existing URLs and update as needed.</li></ul><p>No action is required for users.</p><p><b>Learn more</b></p><ul><li><a href=\"https://learn.microsoft.com/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide\" rel=\"noopener noreferrer\" target=\"_blank\">Unified cloud.microsoft domain for Microsoft 365 apps | Microsoft 365 for enterprise | Microsoft 365 | Microsoft Learn</a></li></ul><p><b>[Compliance considerations]</b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>"
-    }
-  },
-  {
-    "startDateTime": "2026-08-26T22:30:42Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-08-26T22:30:51.943Z",
-    "title": "Teams Admin Center - Single pane for monitoring",
-    "id": "MC1462463",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Teams"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "RoadmapIds",
-        "value": "568782"
-      },
-      {
-        "name": "Summary",
-        "value": "Microsoft Teams admin center will launch a single pane for monitoring and troubleshooting meetings and calls organization-wide, available from late September to mid-October 2026. Admins can view in-progress and completed meetings, identify issues, use detailed diagnostics, apply filters, export data, and leverage Microsoft 365 Copilot for analysis."
-      },
-      {
-        "name": "Platforms",
-        "value": "Web"
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p><b>[What and Why:]</b></p>\n<p>We're excited to introduce an org-wide single pane for monitoring and troubleshooting meetings and calls in the Teams admin center. IT administrators will be able to find all the meetings and calls in one place, get quick insights, and get started with troubleshooting right away.&nbsp;</p><p>&nbsp;The new experience helps administrators:&nbsp;</p><ol><li>View in-progress and completed meetings across the organization from a single location. </li><li>Quickly identify meetings that may require attention.&nbsp;</li><li>Search for meetings using meeting identifiers and other filters.&nbsp;</li></ol><p><br></p>\n\n<p><b>[Rollout Schedule:]</b></p>\n<ul>\n  <li><b>General Availability (Worldwide):</b> Rollout will begin in late September 2026 and is expected to complete by mid October 2026.</li>\n  <li><b>General Availability (GCC):</b> Rollout will begin in late September 2026 and is expected to complete by mid October 2026.</li>\n</ul>\n\n<p><b>[Impact on Your Organization:]</b></p>\n\n<p><b>Who is affected</b></p>\n<ul><li>Teams administrators responsible for monitoring and troubleshooting meeting and call quality across their organization.</li></ul>\n\n<p><b>Platforms and services</b></p>\n<ul>\n  <li>Microsoft Teams</li>\n  <li>Teams admin center</li>\n</ul>\n\n<p><b>What will happen</b></p>\n<p>After rollout, administrators will see a new Meetings experience in the Teams admin center under <b>Meetings &amp; Calls</b>.</p>\n\n<ul>\n  <li>Navigate to <b>Teams admin center &gt; Meetings &amp; Calls &gt; Meetings</b> or <b>Calls</b> to access the updated troubleshooting experience.</li>\n  <li>View and monitor meetings across the organization from a centralized Meetings experience.</li>\n  <li>Review both in-progress and completed meetings, search for specific meetings, apply filters, and open meeting details for troubleshooting.</li>\n  <li>Review completed calls across the organization to identify and troubleshoot call quality issues.</li>\n</ul>\n\n<p><b>Available capabilities include:</b></p>\n\n<ul>\n  <li><b>In-progress meetings:</b> View meetings, town halls, and webinars currently occurring in the organization when at least one participant has a Teams Premium license or Teams Rooms Pro license.<img src=\"\nhttps://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/08/\n21671-in-progress-meetings.png\n\" width=\"400\" height=\"\"></li></ul><ul>\n  <li><b>Completed meetings:</b> View meetings that occurred across the organization during the previous 30 days.</li>\n<p><img src=\"\nhttps://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/08/\n21671-completed-meetings.png\n\" width=\"400\" height=\"\"></p>\n  <li><b>Completed calls:</b> Review completed calls across the organization to investigate call quality issues.</li>\n<p><img src=\"\nhttps://support.microsoft.com/en-us/customercomms/media/messagecenter/2026/08/\n21671-completed-meetings.png\n\" width=\"400\" height=\"\"></p>\n  <li><b>Issue details:</b> Quickly identify issues experienced by participants and access additional details.</li>\n  <li><b>Detailed diagnostics:</b> Drill down into telemetry and diagnostic information to support root cause analysis and troubleshooting.</li>\n  <li><b>Microsoft 365 Copilot for Admins:</b> Use Copilot to investigate individual meetings or analyze trends across the organization.</li>\n  <li><b>Filtering and search:</b> Refine results using filters such as:\n    <ul>\n      <li>Time range (last 7 days, 15 days, 30 days, or a custom date range)</li>\n      <li>Meetings with issues</li>\n      <li>Organizer</li>\n      <li>Meeting type</li>\n      <li>Additional meeting and participant attributes</li>\n    </ul>\n  </li>\n  <li><b>Export:</b> Export meeting and call data for offline analysis, reporting, and investigation.</li>\n</ul>\n\n<p><b>[Action Required / Recommendations:]</b></p>\n<p>No action is required. The updated experience will be available automatically after rollout. Once available, administrators can begin using the new capabilities to monitor and troubleshoot meetings and calls across their organization.</p>\n\n<p><b>[Compliance Considerations:]</b></p>\n<p>No compliance considerations identified, review as appropriate for your organization.</p>"
     }
   },
   {
@@ -8024,7 +7877,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726528Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726529Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772653Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764157Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764157Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1465768\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764158Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -8038,39 +7891,6 @@
     "body": {
       "contentType": "html",
       "content": "<p>Updated November 10, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>[What and Why:]</b></p><p>Microsoft Teams will introduce a new capability that allows users to temporarily pause notifications for a selected period of time. This feature gives users greater control over interruptions, helps reduce notification overload, and enables focused work, meetings, and other activities without requiring changes to existing notification settings.</p><p><b>[Rollout Schedule:]</b></p><ul><li><b>Targeted Release (Worldwide):</b> Rollout begins in mid-September 2026 and is expected to complete by early October 2026.</li><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Rollout begins in early October 2026 and is expected to complete by end November 2026 (previously late October).</li></ul><p><b>[Impact on Your Organization:]</b></p><p><b>Who is affected:</b></p><ul><li>All Microsoft Teams users.</li></ul><p><b>Platforms:</b></p><ul><li>Microsoft Teams desktop, web, and mobile.</li></ul><p><b>What will happen:</b></p><ul><li>Users will be able to temporarily pause Teams notifications for a selected duration.</li><li>The feature helps users focus on important work and meetings without modifying their existing notification settings.</li><li>Users can access this capability from the profile menu in the upper-right corner of the Teams application.</li><li>Once the selected pause period ends, notifications will automatically resume using the user's existing notification preferences.</li></ul><p><b>[Action Required/Recommendations:]</b></p><p>No admin action is required.</p><p>Consider informing users about this new capability so they can take advantage of improved notification management and reduced distractions while maintaining their existing notification preferences.</p><p><b>[Compliance Considerations:]</b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-01T22:33:45Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-10-06T16:58:38.143Z",
-    "title": "(Updated) Outlook for Mac: Sensitivity label recommendations and auto-labeling from attachments",
-    "id": "MC1465779",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "User impact",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Exchange Online",
-      "Microsoft Purview"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Outlook for Mac will auto-apply or recommend Microsoft Purview sensitivity labels for emails based on attached files' labels, enhancing consistent information protection. Rollout begins mid-November 2026. No admin action is required, but organizations should review label policies and inform relevant teams."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated October 6, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>[What and Why:]</b></p><p>We're introducing support in Outlook for Mac that can automatically apply or recommend Microsoft Purview sensitivity labels based on the sensitivity labels assigned to attached files.</p><p>This enhancement helps organizations apply more consistent information protection by aligning email sensitivity labels with the classification of attached content. By reducing the need for manual labeling, organizations can help lower the risk of misclassified communications and support compliance and data protection objectives.</p><p><b>[Rollout Schedule:]</b></p><ul><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Rollout will begin in mid-November 2026 (previously late September) and is expected to complete in mid-November 2026 (previously late September).</li></ul><p><b>[Impact on Your Organization:]</b></p><p><b>Who is affected:</b></p><ul><li>Users who compose email messages in Outlook for Mac.</li><li>Organizations that use Microsoft Purview sensitivity labels.</li></ul><p><b>Platforms and Services:</b></p><ul><li>Outlook for Mac</li><li>Microsoft Purview Information Protection</li></ul><p><b>What will happen:</b></p><ul><li>When users attach files that already have Microsoft Purview sensitivity labels, Outlook for Mac can automatically apply or recommend an appropriate sensitivity label for the email message.</li><li>Email classification can better align with the sensitivity of attached content.</li><li>Depending on your organization's label policies, users may see sensitivity label recommendations or automatic label application while composing messages.</li><li>This capability helps reduce manual labeling effort and promotes a more consistent information protection experience across Outlook clients.</li></ul><p><b>[Action Required / Recommendations:]</b></p><p>No admin action is required.</p><p>We recommend that organizations using Microsoft Purview sensitivity labels:</p><ul><li>Review existing sensitivity label publishing and protection policies.</li><li>Validate that attachment-based label inheritance behavior aligns with organizational compliance and information protection requirements.</li><li>Inform compliance, security, and support teams of the upcoming change so they can address user questions.</li></ul><p><b>[Compliance Considerations:]</b></p><table style=\"border: 1px solid #000;\"><tbody><tr><td data-row=\"row-muwx7r2d-18\"><b>Issue</b></td><td data-row=\"row-muwx7r2d-18\"><b>Explanation</b></td></tr><tr><td data-row=\"row-muwx7r2d-19\">Microsoft Purview labeling behavior</td><td data-row=\"row-muwx7r2d-19\">This change affects how Microsoft Purview sensitivity labels may be applied or recommended for email messages based on the sensitivity labels of attached files.</td></tr><tr><td data-row=\"row-muwx7r2d-20\">Information protection and compliance workflows</td><td data-row=\"row-muwx7r2d-20\">Organizations should verify that automatic or recommended label inheritance aligns with their existing classification and protection requirements.</td></tr></tbody></table>"
     }
   },
   {
@@ -8101,7 +7921,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726322Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726323Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726324Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763929Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576393Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1466307\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576393Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -8179,84 +7999,6 @@
     "body": {
       "contentType": "html",
       "content": "<p>Updated November 16, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>[What and why]</b></p><p>Microsoft Viva Engage is updating email reply notifications to make them more relevant and intent-driven. With this change, users will continue to receive email notifications for interactions that directly involve them, such as direct replies and @mentions, while notification emails generated from broader participation in conversations will be reduced.</p><p>This update is designed to help users focus on the conversations most relevant to them and reduce unnecessary email volume. Existing community subscription settings and other notification controls will remain unchanged.</p><p><b>[Rollout schedule]</b></p><ul><li><b>General Availability (Worldwide):</b> Beginning in <b>early September 2026</b> and expected to complete by <b>end of November 2026</b> (previously late October)</li></ul><p><b>[Impact on your organization]</b></p><p><i>Who is affected</i></p><ul><li>Users who receive Microsoft Viva Engage notifications through email</li><li>Organizations that use Viva Engage communities or storylines</li><li>Users who participate in Viva Engage conversations</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Viva Engage</li><li>Viva Engage email notifications</li></ul><p><i>What will happen</i></p><p>After this rollout:</p><p>Users will continue to receive email notifications when:</p><ul><li>They start a conversation.</li><li>Someone directly replies to their post or comment.</li><li>They are @mentioned.</li></ul><p>Users will no longer be automatically subscribed to all future replies in a conversation because they:</p><ul><li>Read the conversation.</li><li>Commented on the conversation.</li></ul><p>Community subscribers will continue to receive notifications for new posts and announcements.</p><p>Storyline followers will continue to receive notifications for new posts and announcements.</p><p>Existing user notification preferences and tenant-level controls will remain unchanged.</p><p>No new admin settings, policies, or controls will be introduced.</p><p>The change will be enabled automatically as part of the service update.</p><p><b>[Action required and recommendations]</b></p><p>No action is required.</p><p>You may want to:</p><ul><li>Review and update internal documentation that describes Viva Engage email notifications.</li><li>Update training and support materials that reference reply notification behavior.</li><li>Inform support and help desk teams that users may notice a reduction in email notifications from active conversations.</li><li>Gather user feedback after rollout is complete.</li></ul><p><b>[Compliance considerations]</b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-03T22:59:02Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-03T22:59:30.313Z",
-    "title": "Microsoft Teams: Collect information with List Form in Workflows",
-    "id": "MC1466757",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "New feature",
-      "User impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Teams"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "RoadmapIds",
-        "value": "568932"
-      },
-      {
-        "name": "Summary",
-        "value": "Microsoft Teams Workflows will add a new trigger, \"A form is submitted,\" for automating actions based on SharePoint list–backed form responses. Rolling out September–October 2026, it enables posting responses in Teams, uses existing SharePoint governance, requires no admin action, and respects current permissions and policies."
-      },
-      {
-        "name": "Platforms",
-        "value": "Android, Desktop, iOS, Mac, Web"
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p><b>[What and Why:]</b></p>\n<p>We are introducing a new trigger in the Microsoft Teams Workflows app: <b>A form is submitted</b>. This trigger enables organizations to automate actions when users submit responses to forms built on SharePoint lists. Individual form responses can be used as workflow variables, enabling creators to post selected responses to a Teams channel and include additional details as threaded replies.</p>\n<p>Forms created with this experience are backed by SharePoint lists, providing organizations with familiar data management, governance, compliance, and export capabilities.</p>\n\n<p><b>[Rollout Schedule:]</b></p>\n<ul>\n<li><b>Targeted Release (Worldwide):</b> Rollout begins in early September 2026 and is expected to complete by late September 2026.</li>\n<li><b>General Availability (Worldwide):</b> Rollout begins in late September 2026 and is expected to complete by late October 2026.</li>\n</ul>\n\n<p><b>[Impact on Your Organization:]</b></p>\n<p><b>Who is affected:</b> </p><ul><li>Users who can create workflows in Teams.</li></ul>\n<p><b>Platforms and services:</b> Microsoft Teams, Teams Workflows, SharePoint Lists.</p>\n\n<ul>\n<li>Users will see a new trigger, <b>A form is submitted</b>, when creating workflows from scratch in the Teams Workflows app.</li>\n<li>Forms are built on SharePoint lists, and each submitted response is stored as a SharePoint list item.</li>\n<li>The backing SharePoint list can be pinned as a tab in a Teams channel for visibility, tracking, and data export.</li>\n<li>Individual answers from form responses are available as workflow variables and can be used in workflow actions.</li>\n<li>Creators can post one response value as a parent Teams channel message and publish the remainder of the response as threaded replies.</li>\n<li>Existing workflows that use the equivalent trigger in Power Automate are not affected and will continue to operate as they do today.</li>\n<li>Access to form responses follows existing SharePoint site and list permissions.</li>\n<li>Form responses are governed by existing SharePoint retention, compliance, and information governance policies.</li>\n<li>Workflow executions use the connections and permissions of the workflow creator.</li>\n<li>The feature is enabled automatically and follows existing administrative controls and restrictions.</li>\n<li>If your organization restricts SharePoint site or list creation, limits access to the Workflows app, or uses Power Automate Data Loss Prevention (DLP) policies that block the trigger, those controls will continue to apply.</li>\n</ul>\n\n<p><b>[Action Required / Recommendations:]</b></p>\n<p>No admin action is required. The feature will roll out automatically according to the schedule above.</p>\n\n<p>We recommend that administrators:</p>\n<ul>\n<li>Notify users about the new workflow trigger and associated capabilities.</li>\n<li>Review and update internal documentation related to Teams Workflows and form-based business processes.</li>\n<li>Provide guidance on where users should create forms and backing SharePoint lists so that responses are stored in locations already governed by organizational policies.</li>\n<li>Review existing SharePoint permissions, site provisioning processes, and Power Automate DLP policies to ensure they align with organizational governance requirements.</li>\n</ul>\n\n<p><b>[Compliance Considerations:]</b></p>\n<ul>\n<li>Form responses are stored as SharePoint list items in a SharePoint site.</li>\n<li>Access to responses is governed by existing SharePoint site and list permissions.</li>\n<li>Responses are subject to existing SharePoint retention, compliance, and information governance policies.</li>\n<li>No new administrative controls are introduced. Existing SharePoint governance controls, Teams Workflows permissions, and Power Automate DLP policies continue to apply.</li>\n<li>Users can only build and run workflows if they already have permission to create workflows and access the underlying SharePoint resources.</li></ul>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-03T23:02:10Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-08T18:01:03.043Z",
-    "title": "(Updated) Cross-post SharePoint News to Engage",
-    "id": "MC1466762",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "User impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "SharePoint Online",
-      "Microsoft Viva"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "RoadmapIds",
-        "value": "568074"
-      },
-      {
-        "name": "Summary",
-        "value": "SharePoint News can now be cross-posted to Viva Engage communities with full fidelity and unified conversations across feeds, Outlook, Teams, and apps. Rolling out worldwide from late September to October 2026, this feature synchronizes comments and reactions, enhancing content reach without extra effort. Admins should inform users accordingly."
-      },
-      {
-        "name": "Platforms",
-        "value": "Android, Desktop, iOS, Mac, Web"
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated September 8, 2026: We have updated the content. Thank you for your patience. </p><p>[What and why:]</p><p>This feature allows SharePoint authors to distribute news posts to an Engage community or storyline with full fidelity rendering and a unified conversation experience. </p><p>SharePoint News post will appear in full fidelity in Engage across feeds, digests, Outlook, Teams, desktop, web and mobile apps. When distributed, the SharePoint News comments module is replaced with the richer Engage conversation module, ensuring a single, shared discussion thread across surfaces.</p><p>[Rollout schedule:]</p><p>General Availability (Worldwide): We will begin rolling out on late September 2026 and expect to complete by late October 2026.</p><p>[Impact on your organization:]</p><p>SharePoint helps communicators create rich, engaging stories, announcements or news posts for their organizations. Viva Engage helps those stories travel through the communities and conversations where people connect every day. With SharePoint News and Viva Engage cross-posting, authors can now bring these experiences together.</p><p>The new experience lets you distribute a SharePoint news post to a Viva Engage storyline or community in full fidelity, while comments, replies, and reactions made in SharePoint or across Engage surfaces remain synchronized as one conversation.</p><p>Readers get the same experience whether they use Engage on the web or mobile app or the Engage apps in Microsoft Teams and Outlook. Authors can reach these audiences without recreating content or managing separate discussions.</p><p>[Action required / Recommendations:]</p><p>Admins may want to let users know about this change or refresh any training on distributing content from SharePoint to Engage.</p><p>Review the following documentation: <a href=\"https://techcommunity.microsoft.com/blog/spblog/introducing-sharepoint-news-and-viva-engage-cross-posting/4548258\" rel=\"noopener noreferrer\" target=\"_blank\">Introducing SharePoint News and Viva Engage cross-posting</a></p>"
     }
   },
   {
@@ -8348,7 +8090,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1467357\",\"Platform\":\"IOS\",\"Status\":\"Scheduled\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727496Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1467357\",\"Platform\":\"All\",\"Status\":\"Scheduled\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727497Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1467357\",\"Platform\":\"IOS\",\"Status\":\"Scheduled\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765366Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1467357\",\"Platform\":\"All\",\"Status\":\"Scheduled\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765367Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -8501,39 +8243,6 @@
     }
   },
   {
-    "startDateTime": "2026-09-09T00:47:03Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-09T00:47:27.357Z",
-    "title": "[Whiteboard] Standalone app deprecation (Windows, Mobile)",
-    "id": "MC1469557",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "User impact",
-      "Admin impact",
-      "Retirement"
-    ],
-    "isMajorChange": true,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft OneDrive",
-      "Microsoft Teams",
-      "Microsoft 365 apps"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft will retire standalone Whiteboard apps for Windows, iOS, and Android on October 16, 2026. Users must switch to accessing Whiteboard via Microsoft Teams or supported web experiences. Admins should inform users, update resources, and ensure readiness for this transition."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>[What and why:]</p><p>Microsoft Whiteboard is retiring the standalone Whiteboard applications for Windows, iOS, and Android. Beginning October 16, 2026, the standalone Microsoft Whiteboard apps will no longer be supported for work or school accounts and personal Microsoft accounts. Users should access Whiteboard through Microsoft Teams and supported web experiences going forward. After the retirement date, already-installed standalone apps will display a retirement experience and will no longer provide access to Whiteboard galleries or existing Whiteboard content.</p><p>This post is a follow-up reminder to MC1441775 (Microsoft Whiteboard: Retirement of legacy whiteboards and transition to OneDrive-backed whiteboards) and focuses on the upcoming retirement of the standalone Microsoft Whiteboard applications.</p><p>Find more details: <a href=\"https://support.microsoft.com/en-us/whiteboard/retirement-standalone-microsoft-whiteboard-apps\" rel=\"noopener noreferrer\" target=\"_blank\">Whiteboard Standalone App Retirement | Microsoft Support</a></p><p>[Rollout schedule:]</p><p>Worldwide, GCC, GCC High, DoD: We will begin rolling out on mid-October 2026 and expect to complete by mid-October 2026.</p><p>[Impact on your organization:]</p><p>Organizations and users who currently rely on the standalone Microsoft Whiteboard apps for Windows, iOS, or Android will be affected. Beginning <strong>October 16</strong>, <strong>2026</strong>, the standalone apps will no longer be supported and users will need to access Whiteboard through Microsoft Teams or supported web experiences.</p><p>This change only affects the standalone applications. Whiteboard functionality available through Microsoft Teams continues to be supported. Organizations that have already adopted Teams-based Whiteboard experiences will experience minimal impact.</p><p>[Action required / Recommendations:]</p><p>Admins should prepare their organizations for the retirement of the standalone Whiteboard apps by:</p><p>Communicating the retirement date (October 16, 2026) to affected users.</p><p>Encouraging users to transition to Microsoft Whiteboard in Microsoft Teams and supported web experiences before the retirement date.</p><p>Updating internal documentation, training materials, onboarding content, and support resources that reference the standalone Whiteboard applications.</p><p>Validating that users know how to access and collaborate on Whiteboards through Teams and supported web experiences before the standalone apps are retired.</p><p>No additional administrative configuration is required. However, organizations should ensure users are prepared to use the supported Teams-based Whiteboard experience before the retirement date.</p>"
-    }
-  },
-  {
     "startDateTime": "2026-09-09T00:55:25Z",
     "endDateTime": "2027-01-31T08:00:00Z",
     "lastModifiedDateTime": "2026-10-21T16:33:25.79Z",
@@ -8587,39 +8296,6 @@
     "body": {
       "contentType": "html",
       "content": "<div><b>What and why:</b></div><div>New and updated resources are available whether you’re a seasoned IT pro or earlier in your career. Learn how to effectively roll out feature updates to Windows devices and Microsoft 365 Apps in advance of the upcoming Windows 11, version 26H2.</div><div>&nbsp;</div><div><b>Rollout schedule:</b></div><ul><li>All these resources are freely available now.</li><li>The Windows 11, version 26H2 annual feature update is coming soon.</li></ul><div><br></div><div><b>Impact on your organization:</b></div><div>You can deploy updates faster and support your remote workforce by following a three-phase process: plan &gt; prepare &gt; deploy.</div><div>&nbsp;</div><div><b>Action required/recommendations:</b></div><div>Complete a <a href=\"https://learn.microsoft.com/training/paths/stay-current-with-windows/\" rel=\"noopener noreferrer\" target=\"_blank\">redesigned Microsoft learning path</a> for free. It consists of three learning modules:</div><ol><li><a href=\"https://learn.microsoft.com/training/modules/plan-windows/\" rel=\"noopener noreferrer\" target=\"_blank\">Plan to deploy updates for Windows clients and Microsoft 365 apps</a> (23 mins)</li><li><a href=\"https://learn.microsoft.com/training/modules/prepare-windows/\" rel=\"noopener noreferrer\" target=\"_blank\">Prepare to Deploy Updates for Windows Client and Microsoft 365 Apps</a> (44 mins)</li><li><a href=\"https://learn.microsoft.com/training/modules/deploy-windows/\" rel=\"noopener noreferrer\" target=\"_blank\">Deploy Updates For Windows Client And Microsoft 365 Apps</a> (48 mins)</li></ol><div><br></div><div>Additionally, watch a fresh podcast series:</div><ul><li><a href=\"https://www.youtube.com/watch?v=zjM3wf0J3NQ\" rel=\"noopener noreferrer\" target=\"_blank\">Touchstone Podcast Series: Cloud Native Management — Part One: “Plan” (37 mins)</a></li><li><a href=\"https://www.youtube.com/watch?v=6Py4oMGjMfI\" rel=\"noopener noreferrer\" target=\"_blank\">Touchstone Podcast Series: Cloud Native Management — Part Two: “Plan\" (32 mins)</a></li><li><a href=\"https://www.youtube.com/watch?v=J3hMYyIixpE\" rel=\"noopener noreferrer\" target=\"_blank\">Touchstone Podcast Series: Cloud Native Management — Part Three: \"Prepare\" (45 mins)</a></li><li><a href=\"https://www.youtube.com/watch?v=qj4NZ8FE2NA\" rel=\"noopener noreferrer\" target=\"_blank\">Touchstone Podcast Series: Cloud Native Management — Part Four: \"Deploy\" (45 mins)</a></li></ul><div><br></div><div><b>Compliance considerations:</b></div><ul><li>No compliance considerations are identified. Review as appropriate for your organization.</li></ul>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-09T22:27:56Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-15T17:39:24.327Z",
-    "title": "[Whiteboard] Legacy Whiteboard migration to OneDrive",
-    "id": "MC1469957",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "User impact",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft OneDrive",
-      "Microsoft Teams",
-      "Microsoft 365 apps"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Updated September 15, 2026: This message does not apply to Government customers. We apologize for the confusion, and you can safely disregard this message. Microsoft Whiteboard is migrating from legacy Azure-based storage to OneDrive-backed storage. Migration must be completed by September 25, 2026; afterward, legacy Whiteboards become read-only and are deleted by October 16, 2026. Admins should inventory, notify users, and ensure migration before these deadlines."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated September 15, 2026: This message does not apply to Government customers. We apologize for the confusion, and you can safely disregard this message.</p><p>[What and why:]</p><p>Microsoft Whiteboard is completing its transition from legacy Azure-backed storage to OneDrive-backed Whiteboards. Organizations that still have legacy Azure-based Whiteboards must migrate them to OneDrive-backed storage before migration tooling is retired - <b>September 25, 2026</b>. After September 25, 2026, remaining legacy Azure-based Whiteboards become read-only and can no longer be migrated and can be only exported until October 16, 2026. After <b>October 16, 2026</b>, any remaining legacy Azure-based Whiteboards will be permanently deleted and cannot be recovered.</p><p><b>Key dates</b></p><ol><li>Before September 25, 2026: Users can still trigger migration, retry failed migrations, and export important content.</li><li>September 25, 2026: Migration tooling is retired. Remaining legacy Azure-based Whiteboards become read-only and can no longer be migrated, but can still be viewed and exported until October 16, 2026.</li><li>October 16, 2026: Remaining legacy Azure-based Whiteboards are permanently deleted and cannot be recovered.</li><li>November 30, 2026: Legacy Azure Whiteboard service shuts down.</li></ol><p>[Rollout schedule:]</p><p>Worldwide: We will begin rolling out on late September 2026 and expect to complete by mid-October 2026.</p><p>[Impact on your organization:]</p><p>This change impacts organizations that still have legacy Azure-based Microsoft Whiteboards that have not yet been migrated to OneDrive-backed storage.</p><p>After September 25, 2026:</p><ul><li>Users will no longer be able to migrate remaining legacy Azure-based Whiteboards.</li><li>Remaining legacy Azure-based Whiteboards become read-only and can no longer be migrated, but can still be viewed and exported until October 16, 2026.</li><li>Organizations that have not completed migration risk losing access to business content stored in legacy Whiteboards.</li></ul><p>After October 16, 2026:</p><ul><li>Any remaining legacy Azure-based Whiteboards will be permanently deleted and cannot be recovered.</li><li>Enterprise users should access Microsoft Whiteboard through Teams and supported web experiences.</li></ul><p>Organizations that have already completed migration to OneDrive-backed Whiteboards will not experience changes to existing OneDrive-backed content. New Whiteboards are already created in OneDrive-backed storage.</p><p>[Action required / Recommendations:]</p><p>Admins should take the following actions immediately:</p><ul><li>Inventory remaining legacy Whiteboards: Use the WhiteboardAdmin PowerShell module to identify Azure-based Whiteboards that still require migration.</li><li>Communicate with affected users:</li><li>Notify Whiteboard owners of the migration deadline (September 25, 2026) and deletion deadline (October 16, 2026).</li><li>Encourage users to migrate, export, or preserve any business-critical content before the deadlines.</li><li>Validate migration completion: Review migration status and confirm that important Whiteboards, permissions, and user access have been successfully migrated and remain accessible in OneDrive-backed storage.</li><li>Plan for large-scale migrations: For inactive users, orphaned Whiteboards, or large migration volumes, consider using the administrator-driven migration approach documented by Microsoft Whiteboard engineering.</li><li>Update internal guidance: Update user training materials, help documentation, and support procedures to direct users to Microsoft Whiteboard in Teams and supported web experiences rather than standalone applications.</li><li>Act before migration tooling is retired: After September 25, 2026, migration tooling will no longer be available, and no further migration path will exist for remaining legacy Whiteboards.</li></ul>"
     }
   },
   {
@@ -8705,7 +8381,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726661Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726662Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726662Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726663Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726664Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726665Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576432Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764321Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764322Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764323Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764323Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1470410\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764325Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -9047,134 +8723,6 @@
     }
   },
   {
-    "startDateTime": "2026-09-14T23:14:34Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-10-06T17:03:56.843Z",
-    "title": "(Updated) [Outlook Mac] Purview DLP Wait-on-Send Support",
-    "id": "MC1472019",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "User impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Exchange Online",
-      "Microsoft Purview"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Outlook for Mac will support Microsoft Purview DLP wait-on-send policies starting mid-November 2026, allowing organizations to enforce DLP evaluations before sending emails. This enhances data protection by controlling wait times for policy checks, improving compliance and user experience. Administrators should review and configure policies accordingly."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated October 6, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p>[What and why:]</p><p>Outlook for Mac will support Microsoft Purview Data Loss Prevention \\(DLP\\) wait\\-on\\-send policies. Organizations can require a DLP evaluation before an email is sent and configure how long users must wait for policy evaluation to complete. This helps ensure sensitive information is inspected against organizational policies before messages leave the organization while providing administrators with flexible control over the user experience.</p><p>[Rollout schedule:]</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out mid-November 2026 (previously late September) and expect to complete by mid-November 2026 (previously late September).</p><p>[Impact on your organization:]</p><p>This feature helps organizations reduce the risk of sensitive information being sent before Microsoft Purview DLP policies can be evaluated. Administrators can require users to wait for policy inspection and configure the maximum wait time based on organizational requirements. This improves policy enforcement and compliance while allowing organizations to balance security, performance, and user productivity.</p><p>[Action required / Recommendations:]</p><p>Administrators can review their existing Microsoft Purview Data Loss Prevention policies and determine whether wait-on-send enforcement is appropriate for their organization. To take advantage of this feature, administrators may enable and configure the desired wait period within supported DLP policies. No changes are required for organizations that do not plan to use wait-on-send enforcement.</p>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-14T23:15:16Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-10-06T17:01:24.377Z",
-    "title": "(Updated) [Outlook Mobile] Purview DLP Wait-on-Send Support",
-    "id": "MC1472021",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Exchange Online",
-      "Microsoft Purview"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Outlook for iOS and Android will support Microsoft Purview DLP wait-on-send policies starting mid-November 2026, allowing organizations to enforce DLP evaluations before sending emails. Administrators can configure wait times to enhance policy compliance and balance security with user productivity. Review and enable as needed."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated October 6, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p>[What and why:]</p><p>Outlook for iOS and Android will support Microsoft Purview Data Loss Prevention \\(DLP\\) wait\\-on\\-send policies. Organizations can require a DLP evaluation before an email is sent and configure how long users must wait for policy evaluation to complete. This helps ensure sensitive information is inspected against organizational policies before messages leave the organization while providing administrators with flexible control over the user experience.</p><p>[Rollout schedule:]</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out in mid-November 2026 (previously late September) and expect to complete by mid-November 2026 (previously late September).</p><p>[Impact on your organization:]</p><p><span style=\"color: rgb(0, 0, 0);\">This feature helps organizations reduce the risk of sensitive information being sent before Microsoft Purview DLP policies can be evaluated. Administrators can require users to wait for policy inspection and configure the maximum wait time based on organizational requirements. This improves policy enforcement and compliance while allowing organizations to balance security, performance, and user productivity.</span></p><p>[Action required / Recommendations:]</p><p><span style=\"color: rgb(0, 0, 0);\">Administrators can review their existing Microsoft Purview Data Loss Prevention policies and determine whether wait-on-send enforcement is appropriate for their organization. To take advantage of this feature, administrators may enable and configure the desired wait period within supported DLP policies. No changes are required for organizations that do not plan to use wait-on-send enforcement.</span></p>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-14T23:16:21Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-10-06T17:09:18.933Z",
-    "title": "(Updated) [Outlook Mac] Purview Data Loss Prevention support for Calendar Events",
-    "id": "MC1472022",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Exchange Online",
-      "Microsoft Purview"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Outlook for Mac will support Microsoft Purview Data Loss Prevention for calendar events starting mid-November 2026, helping organizations prevent sensitive data sharing in meeting details. Existing DLP policies will automatically apply, requiring no admin action, enhancing consistent compliance across email and calendar."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated October 6, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p>[What and why:]</p><p>Outlook for Mac will support Microsoft Purview Data Loss Prevention \\(DLP\\) policies for calendar events. Organizations can detect and help prevent the sharing of sensitive information in meeting subjects, descriptions, and invite content through policy tips, user remediation, and policy enforcement. This provides consistent compliance protection across email and calendar experiences on Mac devices.</p><p>[Rollout schedule:]</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out mid-November 2026 (previously late September) and expect to complete by mid-November 2026 (previously late September).</p><p>[Impact on your organization:]</p><p>This feature helps organizations extend Microsoft Purview Data Loss Prevention protections to calendar events created in Outlook for Mac. Users receive policy guidance before sending meeting invitations that contain sensitive information, helping reduce accidental data exposure and improve compliance. Organizations benefit from more consistent protection across email and calendar workflows while supporting regulatory and corporate data protection requirements.</p><p>[Action required, Recommendations:]</p><p>No administrator action is required to prepare for this feature. Existing Microsoft Purview Data Loss Prevention policies will automatically apply to supported calendar events in Outlook for Mac. Organizations with DLP policies already configured can benefit from expanded protection of calendar content without additional policy creation or client configuration. Administrators may choose to review existing DLP policies to ensure they align with their organization's compliance requirements.</p>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-14T23:17:00Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-10-06T17:06:38.703Z",
-    "title": "(Updated) [Outlook Mobile] Purview Data Loss Prevention support for Calendar Events",
-    "id": "MC1472023",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Exchange Online",
-      "Microsoft Purview"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Outlook for iOS and Android will support Microsoft Purview Data Loss Prevention for calendar events starting mid-November 2026, helping prevent sensitive data sharing in meeting details. No admin action is needed; existing DLP policies will automatically apply, enhancing compliance across email and calendar."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated October 6, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p>[What and why:]</p><p>Outlook for iOS and Android will support Microsoft Purview Data Loss Prevention \\(DLP\\) policies for calendar events. Organizations can detect and help prevent the sharing of sensitive information in meeting subjects, descriptions, and invite content through policy tips, user remediation, and policy enforcement. This provides consistent compliance protection across email and calendar experiences on mobile devices.</p><p>[Rollout schedule:]</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out mid-November 2026 (previously late September) and expect to complete by mid-November 2026 (previously late September).</p><p>[Impact on your organization:]</p><p>This feature helps organizations extend Microsoft Purview Data Loss Prevention protections to calendar events created from Outlook for iOS and Android. Users receive policy guidance before sending meeting invitations that contain sensitive information, helping reduce accidental data exposure and improve compliance. Organizations benefit from more consistent protection across email and calendar workflows while supporting regulatory and corporate data protection requirements.</p><p>[Action required / Recommendations:]</p><p>No administrator action is required to prepare for this feature. Existing Microsoft Purview Data Loss Prevention policies will automatically apply to supported calendar events in Outlook for iOS and Android. Organizations with DLP policies already configured can benefit from expanded protection of calendar content without additional policy creation or client configuration. Administrators may choose to review existing DLP policies to ensure they align with their organization's compliance requirements.</p>"
-    }
-  },
-  {
     "startDateTime": "2026-09-14T23:18:14Z",
     "endDateTime": "2026-12-31T08:00:00Z",
     "lastModifiedDateTime": "2026-09-14T23:20:08.65Z",
@@ -9301,37 +8849,6 @@
     }
   },
   {
-    "startDateTime": "2026-09-16T22:19:34Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-16T22:20:06.943Z",
-    "title": "Loading Power Query data to Python in Excel Web: Retirement",
-    "id": "MC1473149",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "User impact",
-      "Admin impact",
-      "Retirement"
-    ],
-    "isMajorChange": true,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft 365 apps"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft will retire support for loading Power Query data into Python in Excel for the web on October 16, 2026. This affects users combining Power Query and Python in Excel for the web but not Excel desktop. No admin action is needed; affected users should be notified and workflows reviewed."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>[What and why:]</p><p>Microsoft is retiring support for loading Power Query data into the Python runtime in Excel for the web. After this change, users will no longer be able to use Power Query as a data source for Python in Excel when working in Excel for the web. This retirement aligns investments in Python in Excel with supported experiences and does not affect Excel for Windows desktop.</p><p>[Rollout Schedule:]</p><ul><li>Retirement date: October 16, 2026</li></ul><p>[Impact on Your Organization:]</p><p>Who is affected:</p><ul><li>Users who use Python in Excel with Power Query data sources in Excel for the web.</li></ul><p>Platforms affected:</p><ul><li>Excel for the web</li></ul><p>What will happen:</p><ul><li>Beginning October 16, 2026, users will no longer be able to load Power Query data into the Python runtime in Excel for the web.</li><li>Workflows that depend on combining Power Query and Python in Excel for the web will no longer function as expected.</li><li>No changes are being made to Python in Excel experiences in Excel for Windows desktop.</li><li>Users can continue to import external data by using Power Query and analyze data with Python in Excel on supported desktop experiences.</li></ul><p>[Action Required / Recommendations:]</p><ul><li>No administrative action is required.</li><li>Identify users and business processes that rely on Power Query data being loaded into Python in Excel for the web.</li><li>Notify affected users of the retirement and expected workflow impact.</li><li>Review affected solutions and consider transitioning those workflows to Excel for Windows desktop where this capability remains available.</li><li>Update internal training, documentation, and support materials as needed.</li></ul>"
-    }
-  },
-  {
     "startDateTime": "2026-09-16T22:20:24Z",
     "endDateTime": "2030-01-31T08:00:00Z",
     "lastModifiedDateTime": "2026-09-17T20:58:19.41Z",
@@ -9390,7 +8907,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726981Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726982Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726982Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764739Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576474Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1473153\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576474Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -9489,38 +9006,6 @@
     "body": {
       "contentType": "html",
       "content": "<p><b>[What and why]</b></p><p>To improve security and reduce reliance on vulnerable authentication methods, Microsoft is continuing the retirement of SMS first-factor sign-in in Microsoft Entra ID. Microsoft recommends phishing-resistant authentication methods, such as passkeys, as the preferred sign-in experience because they help reduce the risk of phishing, fraud, and account compromise associated with phone-based authentication.</p><p>Microsoft previously retired SMS first-factor sign-in for Microsoft Entra ID Free tenants and stopped enabling SMS sign-in for newly created tenants. This communication provides an update on the next phase of the retirement effort and actions organizations should take to prepare. Microsoft has announced previous retirement actions in Message Center posts <em>MC1426371, MC1448374</em>, and <em>MC1449181</em>.</p><p>This retirement applies only to Microsoft Entra ID workforce tenant authentication scenarios. It does not apply to Azure AD B2C or Microsoft Entra External ID customer identity scenarios.</p><p><b>[Rollout schedule]</b></p><ul><li><b>Worldwide and GCC:</b> Beginning <b>February 1, 2027</b>, SMS first-factor sign-in will be retired for Microsoft Entra ID tenants.</li></ul><p><b>[Impact on your organization]</b></p><p><em>Who is affected</em></p><p>Organizations that:</p><ul><li>Allow users to sign in using SMS first-factor authentication.</li><li>Rely on SMS first-factor sign-in as a primary authentication method.</li></ul><p><em>Platforms and services</em></p><ul><li>Microsoft Entra ID</li><li>SMS first-factor passwordless sign-in (SignInNoPassword)</li></ul><p><em>What will happen</em></p><p>After February 1, 2027:</p><ul><li>Users will no longer be able to authenticate by using their phone number and an SMS one-time passcode as a primary sign-in method.</li><li>Existing SMS first-factor sign-in configurations will no longer be honored.</li><li>Management and configuration experiences for SMS first-factor sign-in will be removed from Microsoft administration experiences.</li><li>Attempts to sign in by using a registered phone number and SMS one-time passcode will be blocked.</li><li>Users who have another registered authentication method can continue signing in.</li><li>Organizations that do not migrate affected users before the retirement date may experience sign-in disruptions.</li></ul><p><b>[Action required and recommendations]</b></p><p>If your organization uses SMS first-factor sign-in, complete the following actions before February 1, 2027:</p><ul><li>Identify users currently using SMS first-factor sign-in.</li><li>Ensure affected users register an alternative authentication method before February 1, 2027.</li><li>Communicate this change to affected users to prevent sign-in disruptions.</li><li>Migrate users to passkeys or other phishing-resistant authentication methods.</li><li>Review authentication method policies and remove dependencies on SMS first-factor sign-in.</li><li>Review available authentication alternatives and migration guidance.</li></ul><p>The retirement of SMS sign-in as a first-factor authentication method applies even when you use <a href=\"https://learn.microsoft.com/entra/identity/authentication/concept-phone-providers\" rel=\"noopener noreferrer\" target=\"_blank\">Choose Your Own Telephony Provider</a> to continue using SMS or voice as multifactor authentication method. If your organization currently uses SMS sign-in for first-factor authentication, migrate users to supported alternatives based on their scenarios. Alternatives include passkeys, QR code authentication, FIDO2 security keys, and other authentication methods supported by Microsoft Entra ID.</p><p><b>Learn more</b></p><ul><li><a href=\"https://learn.microsoft.com/entra/identity/authentication/howto-authentication-sms-signin#enable-the-sms-based-authentication-method\" target=\"_blank\">SMS-based user sign-in for Microsoft Entra ID - Microsoft Entra ID | Microsoft Learn</a></li></ul><p><b>[Compliance considerations]</b></p><table><tbody><tr><td data-row=\"row-48ru\">Question</td><td data-row=\"row-48ru\">Answer</td></tr><tr><td data-row=\"row-7szu\">Does this change modify how users access Microsoft 365 resources or services?</td><td data-row=\"row-7szu\">Users who currently rely on SMS first-factor authentication must use another registered authentication method after February 1, 2027.</td></tr><tr><td data-row=\"row-k7jv\">Does this change require admin action to maintain user access?</td><td data-row=\"row-k7jv\">Administrators should identify affected users and ensure alternative authentication methods are registered before the retirement date.</td></tr><tr><td data-row=\"row-l8qa\">Does this change affect Conditional Access policies?</td><td data-row=\"row-l8qa\">Organizations may need to review authentication-related policies and dependencies that currently rely on SMS first-factor sign-in.</td></tr><tr><td data-row=\"row-bzwn\">Does this change alter how admins can monitor, report on, or demonstrate compliance activities?</td><td data-row=\"row-bzwn\">Management and configuration experiences for SMS first-factor sign-in will be removed from Microsoft Entra administration experiences.</td></tr><tr><td data-row=\"row-brld\">Does the change include an admin control and can it be controlled through Entra ID group membership?</td><td data-row=\"row-brld\">Existing SMS first-factor sign-in configurations will no longer be honored after the retirement date, requiring administrators to transition users to supported authentication methods.</td></tr></tbody></table>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-18T15:14:04Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-11-16T17:16:29.533Z",
-    "title": "(Updated) Microsoft Defender for Office 365: New MessageContents table in Advanced Hunting for Microsoft Teams messages",
-    "id": "MC1474106",
-    "category": "stayInformed",
-    "severity": "normal",
-    "tags": [
-      "Updated message",
-      "Feature update",
-      "User impact",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Defender XDR"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft Defender for Office 365 introduces a new MessageContents table in Advanced Hunting for Teams messages, enabling authorized security analysts to access Teams message snippets and metadata for improved threat investigations. Rollout is from late September to late November 2026, with access controlled by specific permissions."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>Updated November 16, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>[What and why]</b></p><p>We're introducing a new <b>MessageContents</b> table in Advanced Hunting for Microsoft Teams messages. This new table helps security operations teams investigate threats in Teams by providing access to Teams message snippets and associated message metadata during threat investigations.</p><p>This capability enhances security investigations by allowing authorized analysts to correlate Teams message activity with other security signals available in Advanced Hunting, helping organizations detect, investigate, and respond to threats more effectively.</p><p><b>[Rollout schedule]</b></p><ul><li><b>General Availability (Worldwide):</b> Beginning in <b>late September 2026</b> and expected to complete by<b> late November 2026</b> (previously mid-November)</li></ul><p><b>[Impact on your organization]</b></p><p><i>Who is affected</i></p><ul><li>Security administrators and security analysts who use Microsoft Defender XDR Advanced Hunting</li><li>Organizations that investigate security incidents involving Microsoft Teams communications</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Defender XDR</li><li>Microsoft Defender for Office 365</li><li>Microsoft Teams</li><li>Advanced Hunting</li></ul><p><i>What will happen</i></p><ul><li>A new MessageContents table will become available in Advanced Hunting.</li><li>Authorized users will be able to query Teams message snippets and related message metadata.</li><li>Analysts can correlate Teams message information with other Advanced Hunting data sources during investigations.</li><li>The table can contain Teams message content, so access is permission controlled.</li><li>Users must have the required Advanced Hunting and message preview permissions to access and query the table. Users without the required permissions will not have access to the table.</li><li>Users without the required permissions will not have access to the table.</li><li>The table currently supports Teams messages available through the underlying Teams message metadata source, including messages containing URLs and federated messages.</li></ul><p><b>[Action required and recommendations]</b></p><p>No action is required if your organization does not plan to use this capability.</p><p>If you plan to use this feature:</p><ul><li>Review existing role assignments and determine which security administrators and analysts should have access to Teams message content for security investigations.</li><li>Review the required Advanced Hunting and message preview permissions before providing access.</li><li>Consider updating internal security investigation procedures and documentation.</li></ul><p><b>Learn more</b></p><ul><li><a href=\"https://learn.microsoft.com/defender-xdr/advanced-hunting-overview\" rel=\"noopener noreferrer\" target=\"_blank\">Advanced hunting overview in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn</a></li></ul><p><b>[Compliance considerations]</b></p><table style=\"border: 1px solid #000;\"><tbody><tr><td data-row=\"row-loz7\">Question</td><td data-row=\"row-loz7\">Answer</td></tr><tr><td data-row=\"row-qhkr\">Does the change alter how existing customer data is processed, stored, or accessed?</td><td data-row=\"row-qhkr\">Yes. Authorized users with the required permissions can access Teams message snippets and associated message metadata through the new MessageContents table in Advanced Hunting.</td></tr></tbody></table>"
     }
   },
   {
@@ -9910,37 +9395,6 @@
     }
   },
   {
-    "startDateTime": "2026-09-24T23:28:21Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-24T23:32:44.94Z",
-    "title": "Final reminder: Microsoft Project Online retires on September 30, 2026",
-    "id": "MC1478955",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "User impact",
-      "Admin impact",
-      "Retirement"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Project for the web"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft Project Online will retire on September 30, 2026. Users must migrate to alternatives like Microsoft Planner, Project Server Subscription Edition, or Project Operations before then to avoid data loss. Organizations should contact a Microsoft partner immediately to plan the transition and notify users accordingly."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>[What and why:]</p><p>Microsoft Project Online will retire on September 30, 2026.&nbsp;&nbsp;</p><p>If users are still using Project Online, they will see an in-app banner announcing the retirement.&nbsp;</p><p>If your organization will not be fully migrated by September 30, 2026, we <i>highly recommend</i> you contact a Microsoft partner immediately to make a migration plan and let your Microsoft account team know your plans.&nbsp;&nbsp;</p><p>At Microsoft, we are committed to empowering every organization with a unified, AI-powered and collaborative work management experience that brings together tasks, plans, and projects in one seamless platform. As part of this commitment, we <a href=\"https://techcommunity.microsoft.com/blog/plannerblog/microsoft-project-online-is-retiring-what-you-need-to-know/4450558\" target=\"_blank\">announced the retirement of Project Online</a> last September. The decision reflects our focus on delivering solutions that are modern, scalable, and future-ready—enabling organizations to benefit from the latest innovations in AI, automation, and collaboration.&nbsp;&nbsp;Moving to our next-generation platforms brings enhanced productivity, deeper integration with Microsoft 365, and new capabilities designed for the way people work today and tomorrow.&nbsp;</p><p>This update is <b>exclusive to Project Online and <i>does not affect</i></b> Project desktop/Project Online desktop, Project Server, or Planner.&nbsp;&nbsp;</p><p>We recognize that every organization is unique, with different project management needs and technical requirements. To ensure a smooth transition and continued success, Microsoft is providing three clear paths forward.&nbsp;</p><ol><li><a href=\"https://learn.microsoft.com/planner/\" target=\"_blank\">Microsoft Planner</a>: For organizations seeking a modern, cloud-first, and AI-powered project management experience, Planner is designed for flexibility, collaboration, and scalability—empowering teams to manage everything from simple tasks to complex projects in one unified platform. The premium features of Planner included in our <a href=\"https://www.microsoft.com/microsoft-365/planner/project-plan-3\" target=\"_blank\">Planner and Project Plan 3</a> license, offer advanced features such as portfolios, baselines, dependencies, and Gantt charts.&nbsp;</li><li><a href=\"https://learn.microsoft.com/project/new-features-capabilities-project-server-subscription-edition\" target=\"_blank\">Project Server Subscription Edition</a>: For organizations with advanced project and portfolio management (PPM) requirements, or those needing a short-term solution before moving to the cloud, Project Server Subscription Edition offers comprehensive tools for planning, scheduling, and resource management—built on the latest SharePoint Server technology.&nbsp;</li><li><a href=\"https://learn.microsoft.com/dynamics365/project-operations/\" target=\"_blank\">Project Operations</a>: For Dynamics ERP customers, especially those focused on timesheets and resource scheduling.&nbsp;</li></ol><p>[Rollout schedule:]</p><p>Worldwide, GCC, GCC High, DoD:&nbsp;&nbsp;September 30, 2026.</p><p>[Impact on your organization:]</p><ul><li>After Project Online is retired, you will no longer be able to access your projects or any associated data within the service.&nbsp;&nbsp;</li><li>To avoid disruption and potential data loss, it's essential that you complete your transition to any of the alternatives before the retirement date.&nbsp;</li><li>You can get details about your organization's Project Online usage by following the <a href=\"https://learn.microsoft.com/projectonline/export-user-data-from-project-online#step-2---find-all-project-web-app-sites-in-your-office-365-environment\" target=\"_blank\">Export user data from Project Online</a> documentation.</li></ul><p>[Action required / Recommendations:]</p><ul><li>Identify a Microsoft Partner immediately to help you move off Project Online by month end. To find a partner, contact your Microsoft Sales Representative for a list of recommended partners in your region.&nbsp;</li><li>Evaluate the alternatives proposed above and plan the transition immediately.&nbsp;</li><li>Migrate your data, if needed, before the retirement date.&nbsp;</li><li>This retirement will happen automatically on the specified dates with no admin action required.&nbsp;</li><li>You may want to notify your users and update any internal documentation to reflect the above changes.&nbsp;</li><li>Review documentation to learn more about how to <a href=\"https://learn.microsoft.com/en-us/planner/prepare-for-project-online-retirement\" target=\"_blank\">Prepare for Project Online retirement</a>.&nbsp;</li></ul>"
-    }
-  },
-  {
     "startDateTime": "2026-09-24T23:47:21Z",
     "endDateTime": "2027-02-22T08:00:00Z",
     "lastModifiedDateTime": "2026-09-24T23:47:31.41Z",
@@ -9967,37 +9421,6 @@
     "body": {
       "contentType": "html",
       "content": "<p><b>[What and Why:]</b></p>\n<p>Microsoft is improving how site metadata size is reported in SharePoint. The calculation will include document library field data, giving admins a more complete view of a site’s metadata usage.</p>\n<p>Nothing about your content changes. No content is added, moved, or removed, and the site metadata size limit remains 1 TB per site.</p>\n<p>Because the calculation is more complete, reported metadata size may be higher for some sites. For most sites, the difference will be small and nothing else will change. Some sites may show a size at or above the 1 TB limit once the updated calculation is applied.</p>\n<p><b>[Rollout Schedule:]</b></p>\n<ul><li>General Availability, Worldwide: We will begin rolling out on October 20, 2026.</li><li>Sites already identified as expected to reach or exceed the 1 TB metadata limit will be excluded from the initial rollout to provide additional time to reduce their metadata usage before the correction is applied.</li></ul>\n<p><b>[Impact on Your Organization:]</b></p>\n<p><b>Who is affected:</b></p>\n<ul><li>SharePoint admins who monitor site storage and metadata usage.</li><li>Organizations with SharePoint sites that are close to or above the 1 TB site metadata limit.</li><li>Site owners and users of sites that receive metadata warnings or enforcement messages.</li></ul>\n<p><b>Platforms/Services:</b></p>\n<ul><li>SharePoint Online.</li><li>SharePoint Storage Metrics.</li><li>SharePoint document libraries and lists.</li></ul>\n<p><b>What will happen:</b></p>\n<ul><li>Most organizations will see no change in behavior.</li><li>The visible difference is that reported site metadata size may be higher than before because document library field data is included in the calculation.</li><li>For sites that cross the 1 TB metadata limit after the correction, the site is blocked from adding new metadata until usage is brought back under the limit.</li><li>Existing content stays in place and remains accessible.</li><li>SharePoint shows a warning or error message when the site is close to, or has reached, the metadata limit.</li><li>For sites that reach 80% of the metadata limit, admins can review the metadata size breakdown on the Storage Metrics page.</li></ul>\n<p><b>[Action Required/Recommendations:]</b></p>\n<p>No action is needed for most organizations.</p>\n<p>If you see a metadata warning for a site, review its metadata usage and take steps to reduce it:</p>\n<ul><li>Check the Storage Metrics page for the site. For sites at or above 80% of the metadata limit, the metadata size breakdown is available on this page.</li><li>Delete unneeded items from your lists and document libraries.</li><li>Delete older file versions in your document libraries.</li><li>Remove duplicate files across lists and libraries.</li><li>Follow the steps provided in the in-product warning message.</li><li>Re-check the Storage Metrics page after making changes.</li></ul>\n<p>If a site remains over the 1 TB metadata limit after the correction is applied, the site will be blocked from adding new metadata until usage is reduced below the limit. Existing content will remain accessible.</p>\n<p><b>[Compliance considerations:]</b></p>\n<table><tbody>\n<tr><td>Does the change alter how existing customer data is processed, stored, or accessed?</td><td>Yes. SharePoint metadata size reporting will include document library field data, giving admins a more complete view of site metadata usage. Content is not added, moved, or removed.</td></tr>\n<tr><td>Does the change modify, interrupt, or disable retention policies, holds, or deletion workflows?</td><td>Yes. Sites that exceed the 1 TB metadata limit can be blocked from adding new metadata until usage is reduced below the limit, which may affect creation or update actions that add metadata.</td></tr>\n<tr><td>Does the change alter how admins can monitor, report on, or demonstrate compliance activities?</td><td>Yes. Admins will see a more complete metadata size calculation on the Storage Metrics page and may see warning or error messages when a site is close to or over the limit.</td></tr>\n</tbody></table>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-24T23:49:14Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-24T23:49:20.04Z",
-    "title": "Deprecation of Citrix mVPN Support in Microsoft Edge for Android",
-    "id": "MC1478969",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "User impact",
-      "Admin impact",
-      "Retirement"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft 365 suite"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Microsoft Edge for Android will retire Citrix Mobile VPN (mVPN) integration starting mid-September 2026 due to compatibility issues. Organizations using this integration must identify affected users, assess dependencies, plan migration to alternative solutions, and communicate changes before support ends. Other Edge features remain unaffected."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p>If your organization does not use Citrix Mobile VPN (mVPN) integration support in Microsoft Edge for Android, you can safely disregard this message.</p><p><b>[What and Why:]</b></p><p>Microsoft is retiring Citrix Mobile VPN (mVPN) integration support in Microsoft Edge for Android, beginning with Edge version 153. Citrix mVPN integration in Edge for Android depends on legacy third-party components that present ongoing compatibility and maintenance challenges as Android platform requirements continue to evolve.</p><p>To help ensure a secure, reliable, and supportable experience for Microsoft Edge users, Microsoft will retire Citrix mVPN integration support in Edge for Android.</p><p><b>[Rollout Schedule:]</b></p><ul><li>Retirement begins in mid-September 2026.</li></ul><p><b>[Impact on Your Organization:]</b></p><p><b>Who is affected:</b></p><ul><li>Organizations that currently use Citrix Mobile VPN (mVPN) integration with Microsoft Edge for Android.</li><li>Users who rely on Citrix mVPN to access internal corporate resources through Microsoft Edge for Android.</li><li>Admins responsible for mobile access, Android device support, or Edge for Android configuration.</li></ul><p><b>Platforms/Services:</b></p><ul><li>Microsoft Edge for Android</li><li>Citrix Mobile VPN (mVPN)</li><li>Android devices</li></ul><p><b>What will happen:</b></p><ul><li>Microsoft Edge for Android will no longer integrate with Citrix Mobile VPN (mVPN).</li><li>Users who rely on Citrix mVPN to access internal corporate resources through Edge for Android may need to migrate to an alternative supported mobile access solution.</li><li>Existing workflows that depend specifically on Citrix mVPN integration in Edge for Android may no longer function as expected.</li><li>This change affects only Citrix mVPN integration and does not impact other Microsoft Edge for Android capabilities.</li></ul><p><b>[Action Required/Recommendations:]</b></p><p>Administrators should take the following actions:</p><ul><li><b>Identify affected users:</b> Determine whether your organization currently uses Citrix Mobile VPN (mVPN) with Microsoft Edge for Android.</li><li><b>Review dependencies:</b> Assess business workflows, applications, and internal sites that depend on Citrix mVPN integration in Edge for Android.</li><li><b>Plan a migration strategy:</b> Evaluate and validate alternative supported mobile access solutions that meet your organization's requirements.</li><li><b>Communicate with impacted users:</b> Inform users of the upcoming change and provide guidance on approved replacement solutions.</li><li><b>Complete migration before retirement:</b> Ensure affected users transition away from Citrix mVPN-dependent workflows before support is removed.</li></ul><p><b>[Compliance considerations:]</b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>"
     }
   },
   {
@@ -10098,7 +9521,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Android\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772743Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727431Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727431Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727432Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727433Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727434Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Android\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765282Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765283Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765283Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765284Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765285Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1479277\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765286Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
       },
       {
         "name": "Summary",
@@ -10167,36 +9590,6 @@
     "body": {
       "contentType": "html",
       "content": "<p>Updated November 19, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>[What and Why:]</b></p><p>We are introducing Microsoft Defender XDR Unified role-based access control (Unified RBAC) support for App Governance. As part of this rollout, App Governance permissions associated with select Microsoft Entra roles will change.</p><p>This update helps align App Governance access with Defender XDR role management and provides more consistent permission handling for organizations using Microsoft Defender for Cloud Apps.</p><p><b>[Rollout Schedule:]</b></p><p>General Availability (Worldwide): We will begin rolling out in early December 2026 (previously mid-November) and expect to complete by late December 2026 (previously late November).</p><p><b>[Impact on Your Organization:]</b></p><p><b>Who is affected:</b></p><ul><li>Admins who manage App Governance in Microsoft Defender for Cloud Apps.</li><li>Users assigned Cloud App Security Administrator, Compliance Administrator, Compliance Data Administrator, or custom Microsoft Defender XDR Unified RBAC roles for Microsoft Defender for Cloud Apps.</li></ul><p><b>Platforms/Services:</b></p><ul><li>Microsoft Defender XDR.</li><li>Microsoft Defender for Cloud Apps.</li><li>App Governance.</li></ul><p><b>What will happen:</b></p><ul><li><b>Cloud App Security Administrator:</b> Users with this Microsoft Entra role will gain permission to view and manage App Governance policies.</li><li><b>Compliance Administrator:</b> Users with this Microsoft Entra role will no longer be able to manage App Governance policies or enable and disable App Governance in Settings.</li><li><b>Compliance Data Administrator:</b> Users with this Microsoft Entra role will no longer be able to enable and disable App Governance in Settings.</li><li><b>Custom Defender XDR Unified RBAC roles:</b> Users assigned a custom role in Defender XDR Unified RBAC for Microsoft Defender for Cloud Apps will also get access to App Governance features.</li></ul><p><b>[Action Required/Recommendations:]</b></p><p>Before the enforcement date, we recommend that admins:</p><ul><li>Review users who access App Governance through the Compliance Administrator, Compliance Data Administrator, or Cloud App Security Administrator role.</li><li>Review custom roles in Microsoft Defender XDR Unified RBAC for Microsoft Defender for Cloud Apps.</li><li>Assign another supported Microsoft Entra role or a custom Defender XDR Unified RBAC role to affected users, following least-privilege principles.</li><li>Update internal role assignment guidance and administrator documentation as needed.</li></ul><p><b>[Compliance considerations:]</b></p><table style=\"border: 1px solid #000;\"><tbody><tr><td data-row=\"row-muh0oqbc-4\">Does the change include an admin control, and can it be controlled through Entra ID group membership?</td><td data-row=\"row-muh0oqbc-4\">This change affects App Governance permissions for selected Microsoft Entra roles and custom Microsoft Defender XDR Unified RBAC roles. Admins should review affected role assignments and update them as needed.</td></tr><tr><td data-row=\"row-muh0oqbc-5\">Does the change alter how admins can monitor, report on, or demonstrate compliance activities?</td><td data-row=\"row-muh0oqbc-5\">The change affects which admin roles can access and manage App Governance policies and settings.</td></tr></tbody></table>"
-    }
-  },
-  {
-    "startDateTime": "2026-09-25T21:33:41Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-09-25T21:33:50.53Z",
-    "title": "ADO MCP in Copilot",
-    "id": "MC1479505",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "New feature",
-      "Admin impact"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft Copilot (Microsoft 365)"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "The Azure DevOps MCP Connector integrates Azure DevOps with Microsoft 365 Copilot Deep Work, enabling natural-language queries on work items and project data. Rolling out worldwide in October 2026, it supports multi-step workflows, admin controls, and user-confirmed write actions, enhancing project analysis and automation."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p><b>[What and Why:]</b></p><p>The Azure DevOps (ADO) MCP Connector introduces a protocol-based integration between Azure DevOps and Microsoft 365 Copilot Deep Work. This enables agents to access and analyze work items, bugs, and project data through natural language, reducing the need for manual navigation and query writing when analyzing development work.</p><p>Built on Model Context Protocol (MCP), this connector supports multi-step, agent-driven workflows and lays the foundation for write actions. Write actions are gated by user confirmation and configuration support. This supports business process automation by helping organizations bring project context into Copilot experiences while preserving admin controls.</p><p><b>[Rollout Schedule:]</b></p><ul><li>General Availability (Worldwide): Rollout will begin in mid-October 2026 and is expected to complete by late October 2026.</li></ul><p><b>[Impact on Your Organization:]</b></p><p><b>Who is affected:</b></p><ul><li>Users who use Microsoft 365 Copilot Deep Work to analyze Azure DevOps work items, bugs, and project data.</li><li>Admins who manage Microsoft 365 Copilot data access and Azure DevOps integration settings.</li><li>Organizations that use Azure DevOps for project planning, engineering workflows, or issue tracking.</li></ul><p><b>Platforms/Services:</b></p><ul><li>Microsoft 365 Copilot Deep Work</li><li>Azure DevOps</li><li>Azure DevOps MCP Connector</li><li>Microsoft 365 admin center</li></ul><p><b>What will happen:</b></p><ul><li>Users will be able to ask Microsoft 365 Copilot natural-language questions about Azure DevOps work items, bugs, and project data.</li><li>Copilot agents will be able to access and analyze Azure DevOps data through the ADO MCP Connector when allowed by admin configuration.</li><li>User queries and relevant Copilot context may be shared with Azure DevOps to complete requests.</li><li>Azure DevOps data may be returned to Copilot for responses and supported actions.</li><li>The connector supports multi-step, agent-driven workflows.</li><li>Write actions are supported as a foundation capability and are gated by user confirmation and configuration support.</li><li>Admins can configure the Azure DevOps data in Microsoft 365 Copilot setting in the Microsoft 365 admin center.</li></ul><p><b>[Action Required/Recommendations:]</b></p><p>Before rollout, admins should:</p><ul><li>Review the Azure DevOps data in Microsoft 365 Copilot setting in the Microsoft 365 admin center.</li><li>Choose the appropriate access scope: All users, Specific users and groups, or No user.</li><li>Review the data-sharing notice and applicable Azure DevOps and Microsoft product terms before allowing access.</li><li>Notify affected users and support teams before rollout.</li><li>Update internal guidance for using Azure DevOps data with Microsoft 365 Copilot Deep Work.</li></ul><p><b>[Compliance considerations:]</b></p><table style=\"border: 1px solid #000;\"><tbody><tr><td data-row=\"row-mufxmckm-1\">Does the change alter how existing customer data is processed, stored, or accessed?</td><td data-row=\"row-mufxmckm-1\">User queries and relevant Copilot context may be shared with Azure DevOps to complete requests, and Azure DevOps work items, bugs, and project data may be returned to Copilot for responses and supported actions.</td></tr><tr><td data-row=\"row-mufxmckm-2\">Does the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?</td><td data-row=\"row-mufxmckm-2\">The ADO MCP Connector enables Copilot agents to access and analyze Azure DevOps work items, bugs, and project data through natural language and multi-step agent workflows.</td></tr><tr><td data-row=\"row-mufxmckm-3\">Does the change provide end users any new way of interacting with generative AI?</td><td data-row=\"row-mufxmckm-3\">Users can ask Microsoft 365 Copilot natural-language questions about Azure DevOps project data and receive responses grounded in Azure DevOps content.</td></tr><tr><td data-row=\"row-mufxmckm-4\">Does the change include an admin control and can it be controlled through Entra ID group membership?</td><td data-row=\"row-mufxmckm-4\">Admins can configure the Azure DevOps data in Microsoft 365 Copilot setting in the Microsoft 365 admin center and choose All users, Specific users and groups, or No user.</td></tr><tr><td data-row=\"row-mufxmckm-5\">Does the change allow a user to enable and disable the feature themselves?</td><td data-row=\"row-mufxmckm-5\">Write actions are gated by user confirmation, and user access depends on admin configuration. The user can choose whether to initiate Copilot interactions with Azure DevOps data.</td></tr></tbody></table>"
     }
   },
   {
@@ -10700,7 +10093,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726937Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726937Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726938Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726938Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764687Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764688Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764688Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1484013\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764689Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -10775,7 +10168,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727278Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727279Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772728Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772728Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765109Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576511Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576511Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1485056\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765111Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -12297,7 +11690,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727161Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727162Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727163Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764965Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764965Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1506734\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764967Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -12587,7 +11980,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726377Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726378Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726378Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726379Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772638Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726381Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763998Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763999Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764001Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1509787\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764002Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -13388,7 +12781,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726248Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726249Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726249Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772625Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726251Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763819Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576382Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"IOS\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576382Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763821Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1519866\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763822Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -13846,7 +13239,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523086\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726226Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1523086\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726228Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523086\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763791Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1523086\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763792Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -13888,7 +13281,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523087\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726301Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1523087\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726302Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523087\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763887Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1523087\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763888Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
       },
       {
         "name": "Summary",
@@ -13961,7 +13354,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523090\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726586Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1523090\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726587Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1523090\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764228Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1523090\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764229Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -14792,7 +14185,7 @@
     "details": [
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726814Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726814Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726815Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764523Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764524Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764525Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -14863,7 +14256,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727007Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727008Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727008Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764781Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764782Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530613\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764783Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -14907,7 +14300,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727237Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727249Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772725Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765072Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765072Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530615\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765073Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -15360,37 +14753,6 @@
     }
   },
   {
-    "startDateTime": "2026-10-30T22:11:35Z",
-    "endDateTime": "2026-12-28T08:00:00Z",
-    "lastModifiedDateTime": "2026-11-19T00:56:54.563Z",
-    "title": "Microsoft Teams: Retirement of Translate slides in PowerPoint Live",
-    "id": "MC1532259",
-    "category": "planForChange",
-    "severity": "normal",
-    "tags": [
-      "User impact",
-      "Admin impact",
-      "Retirement"
-    ],
-    "isMajorChange": false,
-    "actionRequiredByDateTime": null,
-    "services": [
-      "Microsoft 365 apps"
-    ],
-    "hasAttachments": false,
-    "viewPoint": null,
-    "details": [
-      {
-        "name": "Summary",
-        "value": "Starting November 30, 2026, the Translate slides feature in PowerPoint Live during Microsoft Teams meetings will be retired worldwide. Attendees will no longer translate slides; slides will display in their original language. No admin action is needed, but organizations should notify users and update related training materials."
-      }
-    ],
-    "body": {
-      "contentType": "html",
-      "content": "<p><b>[What and why]</b></p><p>Starting November 30, 2026, attendees in <i>Microsoft Teams meetings</i> will no longer be able to translate slides into another language in <i>PowerPoint Live</i> by using <b><i>Change view &gt; Translate slides</i></b>. Other PowerPoint Live features for presenters and attendees are not affected.</p><p></p><p><b>[Rollout schedule]</b></p><ul><li><b>Retirement (Worldwide):</b> Beginning and completing in <b>late November 2026</b></li><li>Translate slides will be removed for all attendees on <b>November 30, 2026</b></li></ul><p></p><p><b>[Impact on your organization]</b></p><p><i>Who is affected</i></p><ul><li>Attendees who use Translate slides in <i>PowerPoint Live</i> during Microsoft Teams meetings</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams meetings</li><li>PowerPoint Live</li></ul><p><i>What will happen</i></p><ul><li>Attendees will no longer see the <b>Translate slides</b> option in <i>PowerPoint Live</i> under <b><i>Change view &gt; Translate slides</i></b>.</li><li>Attendees will see slides in the language in which they were created.</li><li>Presenting with PowerPoint Live and other attendee viewing options are not affected.</li><li>There is no admin setting to manage this change.</li><li>No admin action is required.</li><li>Most organizations will see little impact because only a very small share of PowerPoint Live sessions use this option.</li></ul><p></p><p><b>[Action required and recommendations]</b></p><p>No action is required to prepare for this change. Translate slides will be removed automatically for all attendees on November 30, 2026.</p><p>We recommend that you:</p><ul><li>Notify presenters and users in your organization about this change, especially teams that present to audiences who speak different languages.</li><li>Ask presenters to share slides in the languages their audiences need ahead of time.</li><li>Update internal training or help content that mentions Translate slides in <i>PowerPoint Live</i>.</li></ul><p></p><p><b>[Compliance considerations]</b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>"
-    }
-  },
-  {
     "startDateTime": "2026-10-31T03:56:07Z",
     "endDateTime": "2027-02-11T03:56:00Z",
     "lastModifiedDateTime": "2026-10-31T03:56:54.7Z",
@@ -15463,7 +14825,7 @@
     "details": [
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1535647\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726357Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1535647\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726358Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1535647\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763962Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1535647\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763963Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
       },
       {
         "name": "Summary",
@@ -15613,7 +14975,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772733Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772733Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727331Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765158Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765159Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536056\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576516Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -15759,7 +15121,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1536065\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726194Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536065\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726195Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1536065\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763765Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1536065\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763766Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -16423,7 +15785,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1540349\",\"Platform\":\"Android\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726555Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1540349\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726555Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1540349\",\"Platform\":\"Android\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764189Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1540349\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576419Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -17406,7 +16768,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1552390\",\"Platform\":\"IOS\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726642Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1552390\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726643Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1552390\",\"Platform\":\"IOS\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764297Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1552390\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764298Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -17485,7 +16847,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1552392\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726875Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1552392\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726876Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1552392\",\"Platform\":\"Android\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764607Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1552392\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764608Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -17852,7 +17214,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1556098\",\"Platform\":\"IOS\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727559Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1556098\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772756Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1556098\",\"Platform\":\"IOS\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765442Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1556098\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765443Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -18698,7 +18060,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726117Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726118Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7726119Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763658Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763659Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1559642\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576366Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -19168,7 +18530,7 @@
     "details": [
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727199Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.77272Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727201Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727201Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765013Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765014Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765015Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1562275\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765015Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
       },
       {
         "name": "Summary",
@@ -19239,7 +18601,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727578Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727578Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727579Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727579Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765465Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Linux\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765466Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765467Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562278\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765467Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -19281,7 +18643,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727802Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727803Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727803Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765719Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765719Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1562279\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.576572Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -19851,7 +19213,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772768Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.772768Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727681Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765581Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"Mac\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765581Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1574658\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5765582Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
@@ -21887,7 +21249,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Android\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725809Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725811Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725811Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725812Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725812Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7725814Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Android\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763385Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Desktop\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763387Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"IOS\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763388Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Mac\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763388Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"Web\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763389Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"},{\"RoadmapId\":0,\"McPostId\":\"MC1587361\",\"Platform\":\"All\",\"Status\":\"InRollout\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5763391Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":\"StandardRelease\"}]}"
       },
       {
         "name": "Summary",
@@ -22469,7 +21831,7 @@
       },
       {
         "name": "FeatureStatusJson",
-        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1593034\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727062Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1593034\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T06:22:58.7727072Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
+        "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1593034\",\"Platform\":\"Desktop\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764851Z\",\"LatestRing\":null,\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1593034\",\"Platform\":\"All\",\"Status\":\"FeatureRolloutStatusNotSupported\",\"LastUpdateTime\":\"2026-12-28T08:13:59.5764852Z\",\"LatestRing\":null,\"TenantRolloutRing\":null}]}"
       },
       {
         "name": "Summary",
